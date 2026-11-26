@@ -6,12 +6,15 @@ Mise à jour de fiche d'Apidae vers OpenAgenda.
 Développement d'une vignette (API sur notre Extranet).
 
 Descriptif :
+
 <img width="583" height="547" alt="image" src="https://github.com/user-attachments/assets/419873ea-15d6-423f-8ed6-17ca4d3733a2" />
 
 Horaires :
+
 <img width="573" height="477" alt="image" src="https://github.com/user-attachments/assets/d58021f5-0a88-4571-ac2e-4829d63db571" />
 
 Note : 
+
 <img width="581" height="684" alt="image" src="https://github.com/user-attachments/assets/3812e237-7f79-40f8-a181-dcb7524713a2" />
 
 Détail de la requêtes :
